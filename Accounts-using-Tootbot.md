@@ -1,0 +1,12 @@
+This is a running list of accounts that are using Tootbot. If you have an account that uses Tootbot, please [create an issue](https://github.com/corbindavenport/tootbot/issues) or email me@corbin.io with the username, so it can be added to this list.
+
+## Twitter
+
+* [@ItMeIRL](https://twitter.com/ItMeIRL) - /r/me_irl
+* [@PrequelMemesBot](https://twitter.com/PrequelMemesBot) - /r/PrequelMemes
+* [@ItsMeowIRL](https://twitter.com/ItsMeowIRL) - /r/MEOW_IRL
+* [@badreactiongifs](https://twitter.com/badreactiongifs) - /r/shittyreactiongifs
+
+## Mastodon
+
+*Coming soon!*
