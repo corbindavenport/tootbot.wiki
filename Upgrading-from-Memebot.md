@@ -19,6 +19,8 @@ The main new feature in Tootbot, compared to the last version of Memebot, is the
 
 As mentioned above, Tootbot is also more general-purpose, so you can easily create bots for subreddits not based around images.
 
+Once you're done switching to Tootbot, please add it to [the list of accounts using Tootbot](https://github.com/corbindavenport/tootbot/wiki/Accounts-using-Tootbot)!
+
 ## Having problems?
 
 If you're having issues moving to Tootbot, please [create an issue](https://github.com/corbindavenport/tootbot/issues) or send an email to me@corbin.io.
