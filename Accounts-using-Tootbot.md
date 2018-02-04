@@ -9,4 +9,4 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 
 ## Mastodon
 
-*Coming soon!*
+* [meirl@ultrix.me](https://ultrix.me/@meirl) - /r/me_irl
