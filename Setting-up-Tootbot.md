@@ -6,11 +6,9 @@ If you haven't already, download Tootbot to your computer. You can grab the late
 
 ## Install dependencies
 
-Next, you will need to install Python 3. You can download the latest version from [the official Python website](https://www.python.org/downloads/).
+Next, you will need to install Python 3. You can download the latest version from [the official Python website](https://www.python.org/downloads/). Next, you have to install the libraries that Tootbot needs, so run this command in the terminal/command line:
 
-After that, install the [tweepy](https://github.com/tweepy/tweepy), [PRAW](https://praw.readthedocs.io/en/latest/), [py-gfycat](https://github.com/ankeshanand/py-gfycat), [imgurpython](https://github.com/Imgur/imgurpython), [Pillow](https://github.com/python-pillow/Pillow), and [Mastodon.py](https://github.com/halcy/Mastodon.py) libraries. You can install everything by running this one command:
-
-    pip3 install tweepy praw gfycat imgurpython PhotoHash Pillow Mastodon.py
+    pip3 install tweepy praw gfycat imgurpython Pillow Mastodon.py
 
 ## Using the config file
 
