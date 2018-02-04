@@ -1,6 +1,7 @@
 If you were previously using [Memebot](https://github.com/corbindavenport/memebot), it's fairly easy to upgrade to Tootbot. However, there are some things you should know:
 
 * **Context tweets are no longer supported.** Instead, Tootbot adds the Reddit thread link to the main tweet. Due to Twitter no longer showing replies in chronological order (on most clients), context tweets would often be hidden below other replies, thus making it harder for followers to find the original Reddit link.
+* **Repost protection is no longer supported.** The repost protection feature often caused issues, and introduced unnecessary complexity to Memebot's code. It is not available in Tootbot.
 * **Tootbot can replicate Memebot's behavior.** Memebot would automatically ignore all posts that did not link to an image/GIF, but Tootbot is designed to post all types of links by default. However, you can easily go back to only posting media with a config setting. Read the below instructions for how to turn it on.
 
 ## Transitioning to Tootbot
