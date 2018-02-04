@@ -6,6 +6,8 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@PrequelMemesBot](https://twitter.com/PrequelMemesBot) - /r/PrequelMemes
 * [@ItsMeowIRL](https://twitter.com/ItsMeowIRL) - /r/MEOW_IRL
 * [@badreactiongifs](https://twitter.com/badreactiongifs) - /r/shittyreactiongifs
+* [@SequelMemes](https://twitter.com/SequelMemes) - /r/SequelMemes
+* [@EquelMemes](https://twitter.com/EquelMemes) - /r/EquelMemes
 
 ## Mastodon
 
