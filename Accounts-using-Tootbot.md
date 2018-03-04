@@ -1,4 +1,4 @@
-This is a running list of accounts that are using Tootbot. If you have an account that uses Tootbot, please [create an issue](https://github.com/corbindavenport/tootbot/issues) or email me@corbin.io with the username, so it can be added to this list.
+This is a running list of accounts that are using Tootbot. If you have an account that uses Tootbot, please [create an issue](https://github.com/corbindavenport/tootbot/issues) or email me@corbin.io with the username, so it can be added to this list. Only SFW accounts are permitted.
 
 ## Twitter
 
