@@ -72,4 +72,6 @@ If you ever want to re-setup Mastodon access (if you make a new account, for exa
 
 ## Running Tootbot
 
-Now that you have everything set up, Tootbot should start posting to Twitter and/or Mastodon. For detailed instructions for running Tootbot (including automatically running the script when your computer turns on), see [this page](https://github.com/corbindavenport/tootbot/wiki/Running-Tootbot).
+Now that you have everything set up, Tootbot should start posting to Twitter and/or Mastodon. For detailed instructions on  running Tootbot, including automatically running the script when your computer turns on, see [this page](https://github.com/corbindavenport/tootbot/wiki/Running-Tootbot).
+
+Once you're done making a bot account with Tootbot, please add it to [the list of accounts using Tootbot](https://github.com/corbindavenport/tootbot/wiki/Accounts-using-Tootbot)!
