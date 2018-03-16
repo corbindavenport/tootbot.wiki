@@ -8,7 +8,7 @@ If you were previously using [Memebot](https://github.com/corbindavenport/memebo
 
 You should install Tootbot in a new folder, and set it up like a brand new install (see [this page](https://github.com/corbindavenport/tootbot/wiki/Setting-up-Tootbot) for setup instructions). This ensures you won't experience weird bugs from an in-place upgrade.
 
-When asked for Reddit/Twitter/Imgur login information, you can just paste the values from your old `config.ini` file. All of the config options that Memebot had still exist in Tootbot.
+Tootbot will ask for Twitter, Reddit, Imgur, and Twitter API keys at launch - they are not stored in `config.ini` like with Memebot. You can just paste the values from your old `config.ini` file. All of the config options that Memebot had still exist in Tootbot.
 
 Since Tootbot is still a Python script, you run it just like you run Memebot. See [this page](https://github.com/corbindavenport/tootbot/wiki/Running-Tootbot) for instructions if you need help.
 
