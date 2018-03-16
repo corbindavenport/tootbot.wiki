@@ -2,63 +2,74 @@ This guide will help you get Tootbot running on your computer or server. You wil
 
 ## Download Tootbot
 
-If you haven't already, download Tootbot to your computer. You can grab the latest .zip or .tar.gz file from the [releases page](https://github.com/corbindavenport/tootbot/releases). Unzip the file to somewhere on your computer.
+If you haven't already, download Tootbot to your computer. You can grab the latest .zip or .tar.gz file from the [releases page](https://github.com/corbindavenport/tootbot/releases). Unzip the files to somewhere on your computer, like a 'Twitter Bot' folder in your documents folder. Tootbot.py, getmedia.py, and config.ini should all be in the same folder.
 
 ## Install dependencies
 
-Next, you will need to install Python 3. You can download the latest version from [the official Python website](https://www.python.org/downloads/). Next, you have to install the libraries that Tootbot needs, so run this command in the terminal/command line:
+Next, you will need to install Python 3. You can download the latest version from [the official Python website](https://www.python.org/downloads/). **Make sure you check the box that says 'Add Python to PATH', if there is one.**
+
+Next, you have to install the libraries that Tootbot needs, so run this command in the terminal/command line:
 
     pip3 install tweepy praw gfycat imgurpython Pillow Mastodon.py
 
 ## Using the config file
 
-All settings for the bot can be found in the `config.ini` file. Open the file in any text editor and add the following info:
+All settings for the bot can be found in the `config.ini` file. Open the file in any text editor and perform the following tasks:
 
-1. Under the [BotSettings] section, add the name of the subreddit to `SubredditToMonitor` (do not include the /r/). You can also set multiple subreddits using the `+` symbol (example: `AnimalsBeingBros+babyelephantgifs+aww`).
+1. Under the `[BotSettings]` section, add the name of the subreddit to `SubredditToMonitor` (do not include the /r/). You can also set multiple subreddits using the `+` symbol (example: `AnimalsBeingBros+babyelephantgifs+aww`).
 2. By default, the bot will wait at least 600 seconds between tweets to prevent spamming. You can change this by editing the `DelayBetweenTweets` setting in the `[BotSettings]` section.
 3. By default, the bot will only look at the top 10 'hot' posts in a subreddit. You can change this by editing the `PostLimit` setting in the `[BotSettings]` section.
 4. You can enable or disable NSFW posts and self-posts, by changing `NSFWPostsAllowed` and `SelfPostsAllowed` to true or false.
-5. If you want Tootbot to only post media (images, GIFs, GIFV files, etc), set `MediaPostsOnly` to `true`. Keep in mind that only uploads from Imgur, Giphy, Gfycat, and Reddit will work with this feature.
+5. If you want Tootbot to only post media (images, GIFs, GIFV files, etc), set `MediaPostsOnly` to `true`.
 
-## Setting up Imgur and Reddit access
+By default, Tootbot will only post to Twitter. If you want to post to Mastodon, add the name of your instance (e.g. mastodon.social) to `InstanceDomain` in the `[Mastodon]` section. If you want to disable Twitter posting, set `PostToTwitter` in the `[Twitter]` section to `false`.
 
-First, you will have to create an application on Reddit, so Tootbot can obtain posts from Reddit:
+## Entering API information
 
-1. Sign in with your Reddit account
-2. Go to your [app preferences](https://www.reddit.com/prefs/apps) and create a new application at the bottom
-3. Select the application type as 'script'
-4. Add the token (seen below the name of the bot after it's generated) and the secret to the [Reddit] section of the config file
+Next, you need to run Tootbot to setup API access with Reddit, Imgur, and whichever social media platforms you have enabled (Twiter and/or Mastodon). Open the command line/terminal and set your directory to the Tootbot folder. Then type this command:
 
-Next, you need to create an application on Imgur, so the bot can obtain direct image links from Imgur posts and albums:
+```
+python tootbot.py
+```
+
+After Tootbot starts up, it will begin asking for API keys. You only have to do this process once.
+
+### Setting up Reddit API access
+
+1. Log into Reddit, go to your [app preferences](https://www.reddit.com/prefs/apps), and click the 'Create a new application' button at the bottom.
+2. Select 'script' as the application type, and click the 'Create app' button.
+3. You should see a Reddit agent string (underneath 'personal use script') and an agent secret. Paste these into Tootbot when it asks for them, pressing Enter after each one.
+
+![Reddit API keys](https://i.imgur.com/z6HSpVQ.png)
+
+If you ever want to re-setup Reddit access (if you make a new account, for example), just delete the `reddit.secret` file and run Tootbot again.
+
+### Setting up Imgur API access
 
 1. Sign into [Imgur](https://imgur.com/) with your account, or make one if you haven't already.
-2. Register an application [here](https://api.imgur.com/oauth2/addclient). Choose 'OAuth 2 authorization without a callback URL' as the app type.
-3. Add the Client ID and Client secret to the `[Imgur]` section of the config file
+2. Register an application [here](https://api.imgur.com/oauth2/addclient) and choose 'OAuth 2 authorization without a callback URL' as the app type.
+3. Imgur will give you a Client ID and Client Secret. Paste these into Tootbot when it asks for them, pressing Enter after each one.
 
-## Setting up Twitter posting
+If you ever want to re-setup Imgur access (if you make a new account, for example), just delete the `imgur.secret` file and run Tootbot again.
 
-If you want Tootbot to make posts on Twitter, you'll need to create API keys and place them in the config file:
+### Setting up Twitter API access (if Twitter posting is enabled)
 
-1. [Sign in](https://dev.twitter.com/apps) with the Twitter account you want to use with the bot
-2. Click the 'Create New App' button
-3. Fill out the Name, Description, and Website fields with anything you want (you can leave the callback field blank)
-4. Make sure that 'Access level' says 'Read and write'
-5. Click the 'Keys and Access Tokens' tab
-6. Click the 'Create my access token' button
-7. Fill out the `[PrimaryTwitterKeys]` section in the config file with the info
+1. [Sign in](https://dev.twitter.com/apps) with the Twitter account you want to use with the bot.
+2. Click the 'Create New App' button.
+3. Fill out the Name, Description, and Website fields with anything you want. Leave the 'Callback URL' field blank, and click the 'Create your Twitter application' button.
+4. Make sure that 'Access level' says 'Read and write'.
+5. Click the 'Keys and Access Tokens' tab at the top of the page.
+6. Click the 'Create my access token' button.
+7. You should see a Consumer Key, Consumer Secret, Access Token, and Access Token Secret. Paste these into Tootbot when it asks for them, pressing Enter after each one.
 
-To disable Twitter posting, delete everything you entered in the `[Twitter]` section of the config file.
+If you ever want to re-setup Twitter access (if you switch to a new account, for example), just delete the `twitter.secret` file and run Tootbot again.
 
-## Setting up Mastodon posting
+### Setting up Mastodon API access (if Mastodon posting is enabled)
 
-If you want Tootbot to make posts on Mastodon, you'll need to complete a short setup process.
+Just enter the email and password for the Mastodon account you want to use, when Tootbot asks for it. Your login data is only used to generate API keys, it is not stored in any way.
 
-1. If you haven't already, create an account on any Mastodon instance (you can find one [here](https://instances.social/)).
-2. In the `[Mastodon]` section of the config file, put the name of the instance you are using in the `InstanceDomain` field. Only type the domain of the instance, not the https:// part. For example, only type `mastodon.social` or `mstdn.io`, and not `https://mastodon.social/` or `https://mstdn.io/`.
-3. When you start up Tootbot for the first time, you will be asked for the email account and password for your Mastodon account. Once you enter it, an authentication key will be stored in a file called `mastodon.secret`.
-
-To change the account Tootbot uses, just delete the `mastodon.secret` file and start up the script again. To disable Mastodon posting entirely, delete whatever you entered in the `InstanceDomain` field in the config file.
+If you ever want to re-setup Mastodon access (if you make a new account, for example), just delete the `mastodon.secret` file and run Tootbot again.
 
 ## Running Tootbot
 
-Now that you have everything set up, you can run Tootbot. See [this page](https://github.com/corbindavenport/tootbot/wiki/Running-Tootbot) for instructions.
+Now that you have everything set up, Tootbot should start posting to Twitter and/or Mastodon. For detailed instructions for running Tootbot (including automatically running the script when your computer turns on), see [this page](https://github.com/corbindavenport/tootbot/wiki/Running-Tootbot).
