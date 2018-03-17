@@ -8,6 +8,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@badreactiongifs](https://twitter.com/badreactiongifs) - /r/shittyreactiongifs
 * [@SequelMemes](https://twitter.com/SequelMemes) - /r/SequelMemes
 * [@EquelMemes](https://twitter.com/EquelMemes) - /r/EquelMemes
+* [@R_CrappyDesign](https://twitter.com/R_CrappyDesign) - /r/CrappyDesign
 
 ## Mastodon
 
