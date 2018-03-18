@@ -9,6 +9,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@SequelMemes](https://twitter.com/SequelMemes) - /r/SequelMemes
 * [@EquelMemes](https://twitter.com/EquelMemes) - /r/EquelMemes
 * [@R_CrappyDesign](https://twitter.com/R_CrappyDesign) - /r/CrappyDesign
+* [@BlackMagicFckry](https://twitter.com/BlackMagicFckry) - /r/BlackMagicFuckery
 
 ## Mastodon
 
