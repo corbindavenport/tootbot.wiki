@@ -14,4 +14,5 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 
 ## Mastodon
 
-* [meirl@ultrix.me](https://ultrix.me/@meirl) - /r/me_irl
+* [meirlbot@mastodon.social](https://mastodon.social/@meirlbot) - /r/me_irl
+* [imyourmeme@mastodon.social](https://mastodon.social/@imyourmeme) - Various meme subreddits
