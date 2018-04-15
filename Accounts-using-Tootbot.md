@@ -13,6 +13,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@imyourmeme](https://twitter.com/imyourmeme) - Various meme subreddits
 * [@RBattlestations](https://twitter.com/RBattlestations) - /r/RetroBattlestations
 * [@RedditMildly](https://twitter.com/RedditMildly) - /r/mildlyinteresting/
+* [@COMPLETEANAR](https://twitter.com/@COMPLETEANAR) - /r/COMPLETEANARCHY
 
 ## Mastodon
 
