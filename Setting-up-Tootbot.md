@@ -26,7 +26,13 @@ By default, Tootbot will only post to Twitter. If you want to post to Mastodon, 
 
 ## Entering API information
 
-Next, you need to run Tootbot to setup API access with Reddit, Imgur, and whichever social media platforms you have enabled (Twiter and/or Mastodon). Open the command line/terminal and set your directory to the Tootbot folder. Then type this command:
+Next, you need to run Tootbot to setup API access with Reddit, Imgur, and whichever social media platforms you have enabled (Twiter and/or Mastodon). Here's an explanation for what each service is used for:
+
+* The Reddit API is used to grab posts from subreddits.
+* The Imgur API is used to grab direct image URLs from gallery/album links.
+* Twitter and/or Mastodon API access is required for posting to social media.
+
+Open the command line/terminal and set your directory to the Tootbot folder. Then type this command:
 
 ```
 python tootbot.py
