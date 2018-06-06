@@ -8,9 +8,11 @@ If you haven't already, download Tootbot to your computer. You can grab the late
 
 Next, you will need to install Python 3. You can download the latest version from [the official Python website](https://www.python.org/downloads/). **Make sure you check the box that says 'Add Python to PATH', if there is one.**
 
-Next, you have to install the libraries that Tootbot needs, so run this command in the terminal/command line:
+Next, you have to install the libraries that Tootbot needs. Open the command line/terminal and set your directory to the Tootbot folder. Then type this command:
 
-    pip3 install tweepy praw gfycat imgurpython Pillow Mastodon.py
+    pip3 install -r requirements.txt
+
+If you get an error, try using `pip` instead of `pip3`.
 
 ## Using the config file
 
