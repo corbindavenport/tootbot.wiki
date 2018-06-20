@@ -14,6 +14,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@RBattlestations](https://twitter.com/RBattlestations) - /r/RetroBattlestations
 * [@RedditMildly](https://twitter.com/RedditMildly) - /r/mildlyinteresting/
 * [@COMPLETEANAR](https://twitter.com/@COMPLETEANAR) - /r/COMPLETEANARCHY
+* [@FortniteBRBest](https://twitter.com/FortniteBRBest) - /r/FortNiteBR
 
 ## Mastodon
 
