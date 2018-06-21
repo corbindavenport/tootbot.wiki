@@ -21,6 +21,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@toontownreddit](https://twitter.com/toontownreddit) - /r/Toontown and /r/ToontownRewritten
 * [@it_WoofIRL](https://twitter.com/it_WoofIRL) - /r/woolf_irl
 * [@IASIPbot](https://twitter.com/IASIPbot) - /r/IASIP (It's Always Sunny In Philadelphia)
+* [@rBossfight](https://twitter.com/rBossfight) - /r/Bossfight
 
 ## Mastodon
 
