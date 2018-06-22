@@ -24,6 +24,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@it_WoofIRL](https://twitter.com/it_WoofIRL) - /r/woof_irl
 * [@IASIPbot](https://twitter.com/IASIPbot) - /r/IASIP (It's Always Sunny In Philadelphia)
 * [@rBossfight](https://twitter.com/rBossfight) - /r/Bossfight
+* [@DankRedditMeme](https://twitter.com/DankRedditMeme) - /r/dankmemes, /r/DeepFriedMemes, and /r/memes
 
 ## Mastodon
 
