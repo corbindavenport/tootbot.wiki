@@ -26,6 +26,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@rBossfight](https://twitter.com/rBossfight) - /r/Bossfight
 * [@DankRedditMeme](https://twitter.com/DankRedditMeme) - /r/dankmemes, /r/DeepFriedMemes, and /r/memes
 * [@was_an_attempt](https://twitter.com/was_an_attempt) - /r/therewasanattempt
+* [@RDanganronpa](https://twitter.com/RDanganronpa) - /r/danganronpa
 
 ## Mastodon
 
