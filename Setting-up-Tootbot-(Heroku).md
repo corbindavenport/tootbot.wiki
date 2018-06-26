@@ -32,7 +32,7 @@ Come back to this guide once you reach the Reddit and Imgur settings at the bott
 
 1. Log into Reddit, go to your [app preferences](https://www.reddit.com/prefs/apps), and click the 'Create a new application' button at the bottom.
 2. Select 'script' as the application type, and click the 'Create app' button.
-3. You should see a Reddit agent string (underneath 'personal use script') and an agent secret. Paste these into Tootbot when it asks for them, pressing Enter after each one.
+3. You should see a Reddit agent string (underneath 'personal use script') and an agent secret. Paste the agent string into the `REDDIT_AGENT` box, and paste the agent secret into the `REDDIT_SECRET` box.
 
 ![Reddit API keys](https://i.imgur.com/z6HSpVQ.png)
 
@@ -42,7 +42,8 @@ The Imgur API is used to obtain the direct image URLs from Imgur page/gallery/al
 
 1. Sign into [Imgur](https://imgur.com/) with your account, or make one if you haven't already.
 2. Register an application [here](https://api.imgur.com/oauth2/addclient) and choose 'OAuth 2 authorization without a callback URL' as the app type.
-3. Imgur will give you a Client ID and Client Secret. Paste these into Tootbot when it asks for them, pressing Enter after each one.
+3. Imgur will give you a Client ID and Client Secret. Paste the Client ID into the `IMGUR_ID` box, and paste the client secret into the 0
+`IMGUR_SECRET` box.
 
 ### Create the app
 
@@ -63,7 +64,7 @@ Next, you have to create a set of Twitter API keys, if you haven't already.
 Now that you have the API keys, you need to save them in Heroku.
 
 1. Go to the [Heroku dashboard](https://dashboard.heroku.com/apps) and click on the Tootbot app you just made.
-2. Click the settings tab, and click the `Reveal Config Vars` button. At the bottom of the variables list are two blank boxes, one for `KEY` and one for `VALUE`.
+2. Click the Settings tab, and click the `Reveal Config Vars` button. At the bottom of the variables list are two blank boxes, one for `KEY` and one for `VALUE`.
 3. Paste `TWITTER_ACCESS_TOKEN` in the `KEY` box, then paste the Twitter Access Token you just got in the `VALUE` box. Then click the `Add` button.
 4. Paste `TWITTER_ACCESS_TOKEN_SECRET` in the `KEY` box, then paste the Twitter Access Token Secret you just got in the `VALUE` box. Then click the `Add` button.
 5. Paste `TWITTER_CONSUMER_KEY` in the `KEY` box, then paste the Twitter Consumer Key you just got in the `VALUE` box. Then click the `Add` button.
@@ -77,6 +78,6 @@ Now that all your settings and API keys are configured, you can turn on Tootbot.
 
 Tootbot should now be running. You can see Tootbot's messages by clicking the `More` button on the top right and selecting `View logs`.
 
-If you ever want to change Tootbot's settings, just go back to the `Settings` tab, click the `Reveal Config Vars` button, and click the pencil icon next to whatever option you want to change. To see the description/usage instructions for each option, just look at the [deploy page](https://heroku.com/deploy?template=https://github.com/corbindavenport/tootbot/tree/master) again.
+If you ever want to change Tootbot's settings, just go back to the Settings tab, click the `Reveal Config Vars` button, and click the pencil icon next to whatever option you want to change. To see the description/usage instructions for each option, just look at the [deploy page](https://heroku.com/deploy?template=https://github.com/corbindavenport/tootbot/tree/master) again.
 
 Once you're done making a bot account with Tootbot, please add it to [the list of accounts using Tootbot](https://github.com/corbindavenport/tootbot/wiki/Accounts-using-Tootbot)!
