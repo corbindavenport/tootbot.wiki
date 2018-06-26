@@ -80,4 +80,6 @@ Tootbot should now be running. You can see Tootbot's messages by clicking the `M
 
 If you ever want to change Tootbot's settings, just go back to the Settings tab, click the `Reveal Config Vars` button, and click the pencil icon next to whatever option you want to change. To see the description/usage instructions for each option, just look at the [deploy page](https://heroku.com/deploy?template=https://github.com/corbindavenport/tootbot/tree/master) again.
 
+**You have to reboot Tootbot each time you change a setting.** The easiest way to reboot Tootbot is to click the `More` button on the top right of the Heroku dashboard and select `Restart all dynos`.
+
 Once you're done making a bot account with Tootbot, please add it to [the list of accounts using Tootbot](https://github.com/corbindavenport/tootbot/wiki/Accounts-using-Tootbot)!
