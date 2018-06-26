@@ -1,4 +1,4 @@
-This guide will help you get Tootbot running on your computer or server. You will need to run some commands on your computer's terminal or command line. On Mac, you can do this from the 'Terminal' app. On Windows, type 'cmd' in the Start Menu search, and click on 'Command Prompt'.
+This guide will help you get Tootbot running locally on your own computer or server. You will need to run some commands on your computer's terminal or command line. On Mac, you can do this from the 'Terminal' app. On Windows, type 'cmd' in the Start Menu search, and click on 'Command Prompt'.
 
 ## Download Tootbot
 
