@@ -24,7 +24,9 @@ You should see a 'Create new App' page that looks like this:
 
 ![](https://i.imgur.com/ss95HFa.png)
 
-You can set the 'App name' to whatever you want, but it's best to give it the same name as the social media account for easy reference. Below that are the 'Config vars', which are all of Tootbot's settings. Each setting is explained on that page, so just read the descriptions above the text boxes. Come back to this guide once you reach the Reddit and Imgur settings at the bottom.
+You can set the 'App name' to whatever you want, but it's best to give it the same name as the social media account for easy reference. Below that are the 'Config vars', which are all of Tootbot's settings. Each setting is explained on that page, so just read the descriptions above the text boxes.
+
+Come back to this guide once you reach the Reddit and Imgur settings at the bottom.
 
 ### Setting up Reddit API access
 
@@ -42,7 +44,13 @@ The Imgur API is used to obtain the direct image URLs from Imgur page/gallery/al
 2. Register an application [here](https://api.imgur.com/oauth2/addclient) and choose 'OAuth 2 authorization without a callback URL' as the app type.
 3. Imgur will give you a Client ID and Client Secret. Paste these into Tootbot when it asks for them, pressing Enter after each one.
 
-### Setting up Twitter API access (if Twitter posting is enabled)
+### Create the app
+
+Once you've configured all the settings and pasted in the API keys for Reddit and Imgur, click the `Deploy app` button at the very bottom of the page. Once the installation process is done (all the circles have a checkmark), click the `Manage app` button.
+
+## Setting up Twitter API access (if Twitter posting is enabled)
+
+Next, you have to create a set of Twitter API keys, if you haven't already.
 
 1. [Sign in](https://dev.twitter.com/apps) with the Twitter account you want to use with the bot.
 2. Click the 'Create New App' button.
@@ -50,18 +58,25 @@ The Imgur API is used to obtain the direct image URLs from Imgur page/gallery/al
 4. Make sure that 'Access level' says 'Read and write'.
 5. Click the 'Keys and Access Tokens' tab at the top of the page.
 6. Click the 'Create my access token' button.
-7. You should see a Consumer Key, Consumer Secret, Access Token, and Access Token Secret. Paste these into Tootbot when it asks for them, pressing Enter after each one.
+7. You should see a Consumer Key, Consumer Secret, Access Token, and Access Token Secret.
 
-If you ever want to re-setup Twitter access (if you switch to a new account, for example), just delete the `twitter.secret` file and run Tootbot again.
+Now that you have the API keys, you need to save them in Heroku.
 
-### Setting up Mastodon API access (if Mastodon posting is enabled)
+1. Go to the [Heroku dashboard](https://dashboard.heroku.com/apps) and click on the Tootbot app you just made.
+2. Click the settings tab, and click the `Reveal Config Vars` button. At the bottom of the variables list are two blank boxes, one for `KEY` and one for `VALUE`.
+3. Paste `TWITTER_ACCESS_TOKEN` in the `KEY` box, then paste the Twitter Access Token you just got in the `VALUE` box. Then click the `Add` button.
+4. Paste `TWITTER_ACCESS_TOKEN_SECRET` in the `KEY` box, then paste the Twitter Access Token Secret you just got in the `VALUE` box. Then click the `Add` button.
+5. Paste `TWITTER_CONSUMER_KEY` in the `KEY` box, then paste the Twitter Consumer Key you just got in the `VALUE` box. Then click the `Add` button.
+5. Paste `TWITTER_CONSUMER_SECRET` in the `KEY` box, then paste the Twitter Consumer Secret you just got in the `VALUE` box. Then click the `Add` button.
 
-Just enter the email and password for the Mastodon account you want to use, when Tootbot asks for it. Your login data is only used to generate API keys, it is not stored in any way.
+### Turning on Tootbot
 
-If you ever want to re-setup Mastodon access (if you make a new account, for example), just delete the `mastodon.secret` file and run Tootbot again.
+Now that all your settings and API keys are configured, you can turn on Tootbot. Click on the `Overview` tab, and click the `Configure Dynos` link. Then click the pencil icon on the right, click the switch (so it's turned on), and click `Confirm`.
 
-## Running Tootbot
+![](https://i.imgur.com/OVc0pwU.png)
 
-Now that you have everything set up, Tootbot should start posting to Twitter and/or Mastodon. For detailed instructions on  running Tootbot, including automatically running the script when your computer turns on, see [this page](https://github.com/corbindavenport/tootbot/wiki/Running-Tootbot).
+Tootbot should now be running. You can see Tootbot's messages by clicking the `More` button on the top right and selecting `View logs`.
+
+If you ever want to change Tootbot's settings, just go back to the `Settings` tab, click the `Reveal Config Vars` button, and click the pencil icon next to whatever option you want to change. To see the description/usage instructions for each option, just look at the [deploy page](https://heroku.com/deploy?template=https://github.com/corbindavenport/tootbot/tree/master) again.
 
 Once you're done making a bot account with Tootbot, please add it to [the list of accounts using Tootbot](https://github.com/corbindavenport/tootbot/wiki/Accounts-using-Tootbot)!
