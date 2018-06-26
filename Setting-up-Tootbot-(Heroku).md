@@ -82,4 +82,4 @@ If you ever want to change Tootbot's settings, just go back to the Settings tab,
 
 **You have to reboot Tootbot each time you change a setting.** The easiest way to reboot Tootbot is to click the `More` button on the top right of the Heroku dashboard and select `Restart all dynos`.
 
-Once you're done making a bot account with Tootbot, please add it to [the list of accounts using Tootbot](https://github.com/corbindavenport/tootbot/wiki/Accounts-using-Tootbot)!
+Once you're done making a bot account with Tootbot, please add it to [the list of accounts using Tootbot](https://github.com/corbindavenport/tootbot/wiki/Accounts-using-Tootbot)! Also make sure to subscribe to the Tootbot updates feed [via email](https://feedburner.google.com/fb/a/mailverify?uri=tootbot) or [with an RSS reader](http://feeds.feedburner.com/tootbot), so you'll be notified when a new version is available.
