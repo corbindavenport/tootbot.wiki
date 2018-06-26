@@ -9,12 +9,11 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@EquelMemes](https://twitter.com/EquelMemes) - /r/EquelMemes
 * [@R_CrappyDesign](https://twitter.com/R_CrappyDesign) - /r/CrappyDesign
 * [@BlackMagicFckry](https://twitter.com/BlackMagicFckry) - /r/BlackMagicFuckery
-* [@imyourmeme](https://twitter.com/imyourmeme) - Various meme subreddits
 * [@RBattlestations](https://twitter.com/RBattlestations) - /r/RetroBattlestations
 * [@RedditMildly](https://twitter.com/RedditMildly) - /r/mildlyinteresting/
 * [@COMPLETEANAR](https://twitter.com/@COMPLETEANAR) - /r/COMPLETEANARCHY
 * [@FortniteBRBest](https://twitter.com/FortniteBRBest) - /r/FortNiteBR
-* [@ItMeIRL2](https://twitter.com/ItMeIR2L) - /r/me_irl
+* [@ItMeIRL2](https://twitter.com/ItMeIRL2) - /r/me_irl
 * [@Another_me_irl](https://twitter.com/Another_me_irl) - /r/me_irl
 * [@ItMeIRLNEW](https://twitter.com/ItMeIRLNEW) - /r/me_irl
 * [@me_irlreddit](https://twitter.com/me_irlreddit) - /r/me_irl
@@ -27,8 +26,9 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@DankRedditMeme](https://twitter.com/DankRedditMeme) - /r/dankmemes, /r/DeepFriedMemes, and /r/memes
 * [@was_an_attempt](https://twitter.com/was_an_attempt) - /r/therewasanattempt
 * [@RDanganronpa](https://twitter.com/RDanganronpa) - /r/danganronpa
+* [@GrandOrderBot](https://twitter.com/GrandOrderBot) - /r/grandorder
+* [@reddit_squd](https://twitter.com/reddit_squd) - /r/splatoon
 
 ## Mastodon
 
 * [badreactiongifs@mastodon.social](https://mastodon.social/@badreactiongifs) - /r/shittyreactiongifs
-* [imyourmeme@mastodon.social](https://mastodon.social/@imyourmeme) - Various meme subreddits
