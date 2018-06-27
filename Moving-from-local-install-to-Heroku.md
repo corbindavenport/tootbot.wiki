@@ -1,3 +1,5 @@
+# There is currently [a bug with the Heroku script](https://github.com/corbindavenport/tootbot/issues/52) that causes Tootbot to repeatedly post the same content. Please refrain from setting up a Heroku installation for now.
+
 Instead of setting up Tootbot locally on your own computer or server, you can now run Tootbot for free in the cloud using [Heroku](https://www.heroku.com/). This guide will walk you through the process of moving your bot from a local installation to Heroku.
 
 **If you're setting up Tootbot for the first time ever, use [these instructions](https://github.com/corbindavenport/tootbot/wiki/Setting-up-Tootbot-(Heroku)) instead.**
