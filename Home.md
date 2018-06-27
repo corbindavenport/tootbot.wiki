@@ -2,7 +2,7 @@ Welcome to the Tootbot wiki!
 
 ## Setting up Tootbot
 
-* [How to set up Tootbot in the cloud](https://github.com/corbindavenport/tootbot/wiki/Setting-up-Tootbot-(Heroku)) (this is the recommended method!)
+* ~~[How to set up Tootbot in the cloud](https://github.com/corbindavenport/tootbot/wiki/Setting-up-Tootbot-(Heroku))~~ (see [#52](https://github.com/corbindavenport/tootbot/issues/52))
 * [How to set up Tootbot on your computer](https://github.com/corbindavenport/tootbot/wiki/Setting-up-Tootbot-(local-installation))
 
 ## Upgrade help
