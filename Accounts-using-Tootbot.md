@@ -9,6 +9,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@EquelMemes](https://twitter.com/EquelMemes) - /r/EquelMemes
 * [@R_CrappyDesign](https://twitter.com/R_CrappyDesign) - /r/CrappyDesign
 * [@BlackMagicFckry](https://twitter.com/BlackMagicFckry) - /r/BlackMagicFuckery
+* [@MildFuckery](https://twitter.com/MildFuckery) - /r/BlackMagicFuckery
 * [@RBattlestations](https://twitter.com/RBattlestations) - /r/RetroBattlestations
 * [@RedditMildly](https://twitter.com/RedditMildly) - /r/mildlyinteresting/
 * [@COMPLETEANAR](https://twitter.com/@COMPLETEANAR) - /r/COMPLETEANARCHY
