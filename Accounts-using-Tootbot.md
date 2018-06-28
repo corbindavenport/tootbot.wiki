@@ -28,6 +28,8 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@RDanganronpa](https://twitter.com/RDanganronpa) - /r/danganronpa
 * [@GrandOrderBot](https://twitter.com/GrandOrderBot) - /r/grandorder
 * [@reddit_squd](https://twitter.com/reddit_squd) - /r/splatoon
+* [@thehmmmBOT](https://twitter.com/thehmmmBOT) - /r/hmmm
+* [@BPT_BO](https://twitter.com/BPT_BO) - /r/BlackPeopleTwitter
 
 ## Mastodon
 
