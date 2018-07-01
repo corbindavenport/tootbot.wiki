@@ -32,6 +32,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@BPT_BO](https://twitter.com/BPT_BO) - /r/BlackPeopleTwitter
 * [@birbsbot](https://twitter.com/birbsbot) - /r/birbs
 * [@RomanMemesBot](https://twitter.com/RomanMemesBot) - /r/RoughRomanMemes
+* [@redditsmemes](https://twitter.com/redditsmemes) - /r/memes
 
 ## Mastodon
 
