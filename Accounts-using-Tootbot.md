@@ -9,7 +9,6 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@EquelMemes](https://twitter.com/EquelMemes) - /r/EquelMemes
 * [@R_CrappyDesign](https://twitter.com/R_CrappyDesign) - /r/CrappyDesign
 * [@BlackMagicFckry](https://twitter.com/BlackMagicFckry) - /r/BlackMagicFuckery
-* [@MildFuckery](https://twitter.com/MildFuckery) - /r/BlackMagicFuckery
 * [@RBattlestations](https://twitter.com/RBattlestations) - /r/RetroBattlestations
 * [@RedditMildly](https://twitter.com/RedditMildly) - /r/mildlyinteresting/
 * [@COMPLETEANAR](https://twitter.com/@COMPLETEANAR) - /r/COMPLETEANARCHY
@@ -31,6 +30,8 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@reddit_squd](https://twitter.com/reddit_squd) - /r/splatoon
 * [@thehmmmBOT](https://twitter.com/thehmmmBOT) - /r/hmmm
 * [@BPT_BO](https://twitter.com/BPT_BO) - /r/BlackPeopleTwitter
+* [@birbsbot](https://twitter.com/birbsbot) - /r/birbs
+* [@RomanMemesBot](https://twitter.com/RomanMemesBot) - /r/RoughRomanMemes
 
 ## Mastodon
 
