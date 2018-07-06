@@ -16,7 +16,11 @@ If that all sounds good to you, continue on!
 
 ## Deploying to Heroku
 
-First, you'll need to [create a Heroku account](https://signup.heroku.com), if you don't have one already. You only need a free account. If you already have an account, go ahead and [sign in](https://id.heroku.com/login). Once you're logged in, click the button below to deploy a Tootbot application.
+First, you'll need to [create a Heroku account](https://signup.heroku.com), if you don't have one already. You only need a free account. If you already have an account, go ahead and [sign in](https://id.heroku.com/login).
+
+Once you're logged in, enter payment information on [this page](https://heroku.com/verify). This is required for [the Redis addon](https://elements.heroku.com/addons/heroku-redis), but you will not be charged because Tootbot uses the free development tier.
+
+Once you've saved payment information, click the button below to deploy a Tootbot application:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/corbindavenport/tootbot/tree/master)
 
