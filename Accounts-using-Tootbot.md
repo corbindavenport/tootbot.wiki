@@ -16,7 +16,6 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@ItMeIRL2](https://twitter.com/ItMeIRL2) - /r/me_irl
 * [@Another_me_irl](https://twitter.com/Another_me_irl) - /r/me_irl
 * [@ItMeIRLNEW](https://twitter.com/ItMeIRLNEW) - /r/me_irl
-* [@me_irlreddit](https://twitter.com/me_irlreddit) - /r/me_irl
 * [@itmeirlv2](https://twitter.com/itmeirlv2) - /r/me_irl
 * [@it_meirl](https://twitter.com/it_meirl) - /r/meirl
 * [@toontownreddit](https://twitter.com/toontownreddit) - /r/Toontown and /r/ToontownRewritten
@@ -33,6 +32,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@birbsbot](https://twitter.com/birbsbot) - /r/birbs
 * [@RomanMemesBot](https://twitter.com/RomanMemesBot) - /r/RoughRomanMemes
 * [@redditsmemes](https://twitter.com/redditsmemes) - /r/memes
+* [@dogpostingbot](https://twitter.com/dogpostingbot) - /r/WiggleButts, /r/corgies, /r/goldenretrievers, /r/labrador, /r/Blacklabs, /r/sheltie
 
 ## Mastodon
 
