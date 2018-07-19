@@ -6,7 +6,7 @@ If you haven't already, download Tootbot to your computer. You can grab the late
 
 ## Install dependencies
 
-Next, you will need to install Python 3. You can download the latest version from [the official Python website](https://www.python.org/downloads/). **Make sure you check the box that says 'Add Python to PATH', if there is one.**
+Next, you will need to install Python 3.6, which is available on [the official Python website](https://www.python.org/downloads/). Due to [an issue with Tootbot's dependencies](https://github.com/corbindavenport/tootbot/issues/59#issuecomment-406107558), Python 3.7 and above does not work right now. **During the installation, make sure you check the box that says 'Add Python to PATH', if there is one.**
 
 Next, you have to install the libraries that Tootbot needs. Open the command line/terminal and set your directory to the Tootbot folder. Then type this command:
 
