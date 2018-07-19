@@ -34,6 +34,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@redditsmemes](https://twitter.com/redditsmemes) - /r/memes
 * [@dogpostingbot](https://twitter.com/dogpostingbot) - /r/WiggleButts, /r/corgies, /r/goldenretrievers, /r/labrador, /r/Blacklabs, /r/sheltie
 * [@pcmr_bot2](https://twitter.com/pcmr_bot2) - /r/pcmasterrace
+* [@LWIAY_MEMES](https://twitter.com/LWIAY_MEMES) - /r/PewdiepieSubmissions
 
 ## Mastodon
 
