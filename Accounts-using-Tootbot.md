@@ -40,6 +40,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@WeLoveBleps](https://twitter.com/WeLoveBleps) -/r/blep
 * [@memesbot1](https://twitter.com/memesbot1) - /r/memes, /r/dankmemes, /r/woooosh, /r/dank_meme, /r/deepfriedmemes
 * [@ItCatBot](https://twitter.com/ItCatBot) - /r/MEOW_IRL, /r/cats, /r/kittens, /r/cat, /r/kitty, /r/catpictures
+* [@Cull_bot](https://twitter.com/Cull_bot) - /r/survivetheculling
 
 ## Mastodon
 
