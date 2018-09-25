@@ -73,8 +73,6 @@ Once you've configured all the settings and pasted in the API keys for Reddit an
 
 ### Setting up Twitter API access (if Twitter posting is enabled)
 
-Next, you have to create a set of Twitter API keys, if you want the bot to post to Twitter.
-
 1. Go to the [application dashboard](https://developer.twitter.com/en/apps) and click the 'Crete an app' button.
 2. Fill out the required text boxes and click 'Create' at the bottom.
 3. Click the 'Permissions' tab, and make sure the Access permission says 'Read and write'
