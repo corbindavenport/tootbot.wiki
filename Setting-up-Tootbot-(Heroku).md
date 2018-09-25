@@ -12,9 +12,27 @@ There are some differences between running Tootbot locally and running it on Her
 
 If that all sounds good to you, continue on!
 
+## Applying for a Twitter developer account
+
+Due to Twitter's recent [changes to API access](https://blog.twitter.com/developer/en_us/topics/tools/2018/new-developer-requirements-to-protect-our-platform.html), you now have to apply for a developer account. This doesn't take much effort on your part, but you will have to wait a day or two to be accepted. This step is not necessary if you only want to post to Mastodon.
+
+1. [Sign in](https://twitter.com/login) with the Twitter account you want to use with the bot.
+2. Once logged in, go [apply for a developer account](https://developer.twitter.com/en/apply/user).
+3. When asked "Who are you requesting access for?", click the checkbox for "I am requesting access for my own personal use".
+4. Twitter will ask you to explain how you will use the APIs. Type something like this:
+
+```
+1. I'm using Twitter's APIs to repost images from reddit.com to Twitter.
+2. I am not analyzing any tweets.
+3. I will be occasionally posting images to Twitter. The tool using the API will not interact with users in any way.
+4. No Twitter content will be displayed.
+```
+
+Once you submit your application, you have to wait for approval from Twitter. You should receive an email in the next day or two. Continue on with this guide once you receive approval.
+
 ## Deploying to Heroku
 
-First, you'll need to [create a Heroku account](https://signup.heroku.com), if you don't have one already. You only need a free account. If you already have an account, go ahead and [sign in](https://id.heroku.com/login).
+Next, you need to [create a Heroku account](https://signup.heroku.com), if you don't have one already. You only need a free account. If you already have an account, go ahead and [sign in](https://id.heroku.com/login).
 
 Once you're logged in, enter payment information on [this page](https://heroku.com/verify). This is required for [the Redis addon](https://elements.heroku.com/addons/heroku-redis), but you will not be charged because Tootbot uses the free development tier.
 
@@ -49,23 +67,20 @@ The Imgur API is used to obtain the direct image URLs from Imgur page/gallery/al
 3. Imgur will give you a Client ID and Client Secret. Paste the Client ID into the `IMGUR_ID` box, and paste the client secret into the 0
 `IMGUR_SECRET` box.
 
-### Create the app
+### Creating the Heroku app
 
 Once you've configured all the settings and pasted in the API keys for Reddit and Imgur, click the `Deploy app` button at the very bottom of the page. Once the installation process is done (all the circles have a checkmark), click the `Manage app` button.
 
-## Setting up Twitter API access (if Twitter posting is enabled)
+### Setting up Twitter API access (if Twitter posting is enabled)
 
-Next, you have to create a set of Twitter API keys, if you haven't already.
+Next, you have to create a set of Twitter API keys, if you want the bot to post to Twitter.
 
-1. [Sign in](https://dev.twitter.com/apps) with the Twitter account you want to use with the bot.
-2. Click the 'Create New App' button.
-3. Fill out the Name, Description, and Website fields with anything you want. Leave the 'Callback URL' field blank, and click the 'Create your Twitter application' button.
-4. Make sure that 'Access level' says 'Read and write'.
-5. Click the 'Keys and Access Tokens' tab at the top of the page.
-6. Click the 'Create my access token' button.
-7. You should see a Consumer Key, Consumer Secret, Access Token, and Access Token Secret.
+1. Go to the [application dashboard](https://developer.twitter.com/en/apps) and click the 'Crete an app' button.
+2. Fill out the required text boxes and click 'Create' at the bottom.
+3. Click the 'Permissions' tab, and make sure the Access permission says 'Read and write'
+4. Click the 'Keys and tokens' tab, and click the 'Create' button underneath 'Access token & access token secret'.
 
-Now that you have the API keys, you need to save them in Heroku.
+Now that you have all the API keys, you need to save them in Heroku.
 
 1. Go to the [Heroku dashboard](https://dashboard.heroku.com/apps) and click on the Tootbot app you just made.
 2. Click the Settings tab, and click the `Reveal Config Vars` button. At the bottom of the variables list are two blank boxes, one for `KEY` and one for `VALUE`.
@@ -74,7 +89,7 @@ Now that you have the API keys, you need to save them in Heroku.
 5. Paste `TWITTER_CONSUMER_KEY` in the `KEY` box, then paste the Twitter Consumer Key you just got in the `VALUE` box. Then click the `Add` button.
 5. Paste `TWITTER_CONSUMER_SECRET` in the `KEY` box, then paste the Twitter Consumer Secret you just got in the `VALUE` box. Then click the `Add` button.
 
-### Turning on Tootbot
+## Turning on Tootbot
 
 Now that all your settings and API keys are configured, you can turn on Tootbot. Click on the `Overview` tab, and click the `Configure Dynos` link. Then click the pencil icon on the right, click the switch (so it's turned on), and click `Confirm`.
 
