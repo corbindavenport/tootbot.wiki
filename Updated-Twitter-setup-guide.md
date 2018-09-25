@@ -11,3 +11,4 @@
 3. I will be occasionally posting images to Twitter. The tool using the API will not interact with users in any way.
 4. No Twitter content will be displayed.
 ```
+5. Once you submit your application, you have to wait for approval from Twitter.
