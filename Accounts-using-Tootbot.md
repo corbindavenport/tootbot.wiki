@@ -42,6 +42,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@ItCatBot](https://twitter.com/ItCatBot) - /r/MEOW_IRL, /r/cats, /r/kittens, /r/cat, /r/kitty, /r/catpictures
 * [@Cull_bot](https://twitter.com/Cull_bot) - /r/survivetheculling
 * [@rawwbot](https://twitter.com/rawwbot) - /r/aww, /r/AnimalsBeingBros
+* [@r_HistoryMemes](https://twitter.com/r_HistoryMemes) - /r/HistoryMemes
 
 ## Mastodon
 
