@@ -43,6 +43,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@Cull_bot](https://twitter.com/Cull_bot) - /r/survivetheculling
 * [@rawwbot](https://twitter.com/rawwbot) - /r/aww, /r/AnimalsBeingBros
 * [@r_HistoryMemes](https://twitter.com/r_HistoryMemes) - /r/HistoryMemes
+* [@PetscopR](https://twitter.com/PetscopR) - /r/Petscop
 
 ## Mastodon
 
