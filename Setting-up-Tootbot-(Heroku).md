@@ -87,6 +87,21 @@ Now that you have all the API keys, you need to save them in Heroku.
 5. Paste `TWITTER_CONSUMER_KEY` in the `KEY` box, then paste the Twitter Consumer Key you just got in the `VALUE` box. Then click the `Add` button.
 5. Paste `TWITTER_CONSUMER_SECRET` in the `KEY` box, then paste the Twitter Consumer Secret you just got in the `VALUE` box. Then click the `Add` button.
 
+### Setting up Mastodon API access (if Mastodon posting is enabled)
+
+1. Log into a Mastodon account and click on the settings gear above the compose window.
+2. In the settings, click 'Development', then click the 'New Application' button.
+3. Enter a name (it can be anything) and click the 'Submit' button at the bottom of the page. You don't need to mess with any other options on the page.
+4. Click the application you just created and copy the Access Token.
+
+Now that you have the access token, you need to save it into Heroku.
+
+1. Go to the [Heroku dashboard](https://dashboard.heroku.com/apps) and click on the Tootbot app you just made.
+2. Click the Settings tab, and click the `Reveal Config Vars` button. At the bottom of the variables list are two blank boxes, one for `KEY` and one for `VALUE`.
+3. Paste `MASTODON_ACCESS_TOKEN` in the `KEY` box, then paste the Access Token you just got in the `VALUE` box. Then click the `Add` button.
+4. Paste `MASTODON_INSTANCE_DOMAIN` in the `KEY` box, then paste the domain name of the Mastodon instance you're using (e.g. mastodon.social, no 'https' or slashes) in the `VALUE` box. Then click the `Add` button.
+3. Paste `MASTODON_SENSITIVE_MEDIA` in the `KEY` box, then type `false` in the `VALUE` box. If you want all media attachments on Mastodon to be marked as sensitive, type `true` instead. Then click the `Add` button.
+
 ## Turning on Tootbot
 
 Now that all your settings and API keys are configured, you can turn on Tootbot. Click on the `Overview` tab, and click the `Configure Dynos` link. Then click the pencil icon on the right, click the switch (so it's turned on), and click `Confirm`.
