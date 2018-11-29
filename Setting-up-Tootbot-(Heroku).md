@@ -8,13 +8,12 @@ There are some differences between running Tootbot locally and running it on Her
 
 * **You can't modify the Tootbot script.** If you need to change how Tootbot works, you should set up Tootbot locally instead. Heroku doesn't allow you to modify scripts running in the cloud, unless you install [the Heroku command line application](https://devcenter.heroku.com/categories/command-line). You can still change all of Tootbot's settings.
 * **Cache works differently.** The Heroku version of Toobot uses a [Redis](https://en.wikipedia.org/wiki/Redis) database for storing Reddit links that have been posted, instead of adding them to the `cache.csv` file.
-* **Mastodon is not supported.** Right now, Tootbot on Heroku can only post to Twitter. Posting to Mastodon will eventually be supported, but it doesn't work right now.
 
 If that all sounds good to you, continue on!
 
 ## Applying for a Twitter developer account
 
-Due to Twitter's recent [changes to API access](https://blog.twitter.com/developer/en_us/topics/tools/2018/new-developer-requirements-to-protect-our-platform.html), you now have to apply for a developer account. This doesn't take much effort on your part, but you will have to wait a day or two to be accepted. This step is not necessary if you only want to post to Mastodon.
+Due to Twitter's recent [changes to API access](https://blog.twitter.com/developer/en_us/topics/tools/2018/new-developer-requirements-to-protect-our-platform.html), you now have to apply for a developer account if you want your bot to post to Twitter. This doesn't take much effort on your part, but you will have to wait a day or two to be accepted. This step is not necessary if you only want to post to Mastodon.
 
 1. [Sign in](https://twitter.com/login) with the Twitter account you want to use with the bot.
 2. Once logged in, go [apply for a developer account](https://developer.twitter.com/en/apply/user).
