@@ -7,8 +7,7 @@ Instead of setting up Tootbot locally on your own computer or server, you can no
 There are some differences between running Tootbot locally and running it on Heroku. Most people won't mind these limitations, but it's important to keep them in mind:
 
 * **You can't modify the Tootbot script.** If you need to change how Tootbot works, you should set up Tootbot locally instead. Heroku doesn't allow you to modify scripts running in the cloud, unless you install [the Heroku command line application](https://devcenter.heroku.com/categories/command-line). You can still change all of Tootbot's settings.
-* **The cache and log files are wiped on shutdown.** Tootbot saves a list of every Reddit post it tweets, so it doesn't tweet the same link twice. The list is stored in the `cache.csv` file. Heroku wipes the cache and log files every time the bot is shut down, so Tootbot effectively 'forgets' everything it posted when you restart it. The only time you need to restart Tootbot is when you change any settings.
-* **Mastodon is not supported.** Right now, Tootbot on Heroku can only post to Twitter. Posting to Mastodon will eventually be supported, but it doesn't work right now.
+* **Cache works differently.** The Heroku version of Toobot uses a [Redis](https://en.wikipedia.org/wiki/Redis) database for storing Reddit links that have been posted, instead of adding them to the `cache.csv` file.
 
 If that all sounds good to you, continue on!
 
@@ -34,7 +33,7 @@ You also need to enter the Reddit and Imgur API keys on this page. Tootbot store
 
 Once you've configured all the settings and pasted in the API keys for Reddit and Imgur, click the `Deploy app` button at the very bottom of the page. Once the installation process is done (all the circles have a checkmark), click the `Manage app` button.
 
-## Setting up Twitter API access (if Twitter posting is enabled)
+### Setting up Twitter API access (if Twitter posting is enabled)
 
 Tootbot stores your Twitter API keys in the `twitter.secret` file. You'll need to create some config variables in Heroku and paste your existing keys in.
 
@@ -45,7 +44,15 @@ Tootbot stores your Twitter API keys in the `twitter.secret` file. You'll need t
 5. Paste `TWITTER_CONSUMER_KEY` in the `KEY` box, then paste the Twitter Consumer Key from `twitter.secret` in the `VALUE` box. Then click the `Add` button.
 5. Paste `TWITTER_CONSUMER_SECRET` in the `KEY` box, then paste the Twitter Consumer Secret from `twitter.secret` in the `VALUE` box. Then click the `Add` button.
 
-### Turning on Tootbot
+### Setting up Mastodon API access (if Mastodon posting is enabled)
+
+1. Go to the [Heroku dashboard](https://dashboard.heroku.com/apps) and click on the Tootbot app you just made.
+2. Click the Settings tab, and click the `Reveal Config Vars` button. At the bottom of the variables list are two blank boxes, one for `KEY` and one for `VALUE`.
+3. Paste `MASTODON_ACCESS_TOKEN` in the `KEY` box, then paste the Access Token from your `mastodon.secret` file. Then click the `Add` button.
+4. Paste `MASTODON_INSTANCE_DOMAIN` in the `KEY` box, then paste the domain name of the Mastodon instance you're using (e.g. mastodon.social, no 'https' or slashes) in the `VALUE` box. Then click the `Add` button.
+3. Paste `MASTODON_SENSITIVE_MEDIA` in the `KEY` box, then type `false` in the `VALUE` box. If you want all media attachments on Mastodon to be marked as sensitive, type `true` instead. Then click the `Add` button.
+
+## Turning on Tootbot
 
 Now that all your settings and API keys are configured, you can turn on Tootbot. Click on the `Overview` tab, and click the `Configure Dynos` link. Then click the pencil icon on the right, click the switch (so it's turned on), and click `Confirm`.
 
