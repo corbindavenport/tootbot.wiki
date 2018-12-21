@@ -51,7 +51,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 ## Mastodon
 
 * [@babyelephantgifs@botsin.space](https://botsin.space/@babyelephantgifs) - /r/babyelephantgifs
-* [@badreactiongifs@mastodon.social](https://mastodon.social/@badreactiongifs) - /r/shittyreactiongifs
+* [@happycows](https://botsin.space/@happycows) - /r/happycowgifs
 * [@ItMeIRL@social.acos.tv](https://social.acos.tv/@ItMeIRL) - /r/me_irl
 * [@ItsMeowIRL@social.acos.tv](https://social.acos.tv/@ItsMeowIRL) - /r/meow_irl
 * [@CatBot@social.acos.tv](https://social.acos.tv/@CatBot) - /r/cats, /r/kittens, /r/cat, /r/kitty, /r/catpicturesm /r/CatGifs
