@@ -46,6 +46,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@PetscopR](https://twitter.com/PetscopR) - /r/Petscop
 * [@ShittyRainbow6](https://twitter.com/ShittyRainbow6) - /r/shittyrainbow6
 * [@pyroSubMEMES](https://twitter.com/pyroSubMEMES) - /r/pyrocynical
+* [@FamFriendlyPyro](https://twitter.com/FamFriendlyPyro) - /r/pyrocynical
 * [@ApandahMEMES](https://twitter.com/ApandahMEMES) - /r/Apandah
 
 ## Mastodon
