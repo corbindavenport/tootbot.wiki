@@ -45,6 +45,7 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 * [@FamFriendlyPyro](https://twitter.com/FamFriendlyPyro) - /r/pyrocynical
 * [@cursedimagesbot](https://twitter.com/cursedimagesbot) - /r/cursedimages
 * [@RedditDank](https://twitter.com/RedditDank) - /r/memes
+* [@r_fortnitebr](https://twitter.com/r_fortnitebr) - /r/FortNiteBR
 
 ## Mastodon
 
