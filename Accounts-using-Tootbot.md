@@ -2,8 +2,6 @@ This is a running list of accounts that are using Tootbot. If you have an accoun
 
 ## Twitter
 
-**These accounts are also in [a Twitter list](https://twitter.com/corbindavenport/lists/tootbot-bots).**
-
 * [@SequelMemes](https://twitter.com/SequelMemes) - /r/SequelMemes
 * [@R_CrappyDesign](https://twitter.com/R_CrappyDesign) - /r/CrappyDesign
 * [@BlackMagicFckry](https://twitter.com/BlackMagicFckry) - /r/BlackMagicFuckery
